@@ -1,0 +1,5 @@
+(a) max |b_lm - b_manual| = 3.41e-13
+(b) max |SE_vectorized - SE_loop| = 4.76e-15 (G = 3042 families)
+(c) Table 2: 71 of 72 estimates/SEs equal the published values after rounding;
+    the remaining entry (inpatient SE, 50% plan: 264.495 vs. 265) differs only by rounding.
+Run on 2026-12-10 20:32 with R version 4.6.1 (2026-06-24)
