@@ -175,10 +175,8 @@ write.csv(plan_tests, file.path("output", "tables", "plan_by_income_tests.csv"),
 print(plan_tests);
 
 # --- Figure 1: grouped bars by plan and income tercile -----------------
-# Style follows the figures4papers house style (scientific-figure-making skill),
-# set in Times:
-# one blue at three lightness steps for the ordered terciles, top and right
-# spines removed, no grid, frameless legend in its own panel, bold panel letters.
+# One blue at three lightness steps for the ordered terciles, 95% CI error bars,
+# pooled estimates from Table 3 in the first group. Text in Times.
 blue_main = "#0F4D92";
 tint = function(hex, a){ rgb(t(col2rgb(hex) * a + 255 * (1 - a)), maxColorValue = 255); };
 cols = c(Low = tint(blue_main, 1), Middle = tint(blue_main, 0.6), High = tint(blue_main, 0.3));
